@@ -1,0 +1,18 @@
+{
+    "rendezvous": {
+        "address": "45.171.101.167",
+        "port": 8080
+    },
+    "peer": {
+        "name": "JBL",
+        "namespace": "CIC",
+        "listen_ip": "0.0.0.0",
+        "listen_port": 5000
+    },
+    "connection": {
+        "buffer_size": 4096,
+        "timeout": 5.0,
+        "max_reconnect_attempts": 5,
+        "ping_interval": 30
+    }
+}
